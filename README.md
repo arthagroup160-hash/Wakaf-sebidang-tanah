@@ -1,0 +1,1 @@
+# Wakaf-sebidang-tanah
